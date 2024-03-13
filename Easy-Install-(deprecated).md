@@ -1,3 +1,7 @@
+# Deprecated
+`esphome-flasher` has been deprecated, the project has been archived since July 2023.
+Please see the even simpler install method [here](https://github.com/gkoh/furble/wiki/Easy-Web-Install).
+
 # Summary
 This guide is for users that _just want to make it work_.
 
