@@ -2,7 +2,7 @@
 This install guide is aimed for those interested in compiling and developing `furble`.
 It is aimed at users familiar with the Linux command line.
 
-# Install Platformio
+# Install PlatformIO
 The installation of `platformio` will depend on your Linux distribution, however, generic instructions are provided by PlatformIO here:
 https://docs.platformio.org/en/latest//core/installation/index.html
 
