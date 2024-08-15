@@ -3,7 +3,7 @@ Welcome to the furble wiki!
 # Installation Guide
 * [Easy Web Install](Easy-Web-Install)
 * [Linux Command Line (For Developers)](Linux-Command-Line-(For-Developers))
-* [~Easy Install (deprecated)~](Easy-Install)
+* [~Easy Install (deprecated)~](Easy-Install-(deprecated))
 
 # Cases/Enclosures
 * [M5StickC and GPS](M5StickC-and-GPS-Enclosure)
