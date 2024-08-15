@@ -10,4 +10,4 @@ Welcome to the furble wiki!
 
 # Development
 * [General Notes](General-Notes)
-* [Reverse Engineering](Reverse0-Engineering)
+* [Reverse Engineering](Reverse-Engineering)
