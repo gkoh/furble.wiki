@@ -6,4 +6,7 @@ Welcome to the furble wiki!
 * [~Easy Install (deprecated)~](https://github.com/gkoh/furble/wiki/Easy-Install)
 
 # Cases/Enclosures
-* [M5StickC and GPS](https://github.com/gkoh/furble/wiki/M5StickC-and-GPS-Enclosure)
+* [M5StickC and GPS](M5StickC-and-GPS-Enclosure)
+
+# Development
+* [General Notes]()
