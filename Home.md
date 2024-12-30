@@ -10,4 +10,5 @@ Welcome to the furble wiki!
 
 # Development
 * [General Notes](General-Notes)
+* [Power Consumption](Power-Consumption)
 * [Reverse Engineering](Reverse-Engineering)
