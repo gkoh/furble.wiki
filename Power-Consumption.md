@@ -3,7 +3,7 @@
 As a battery operated device, power consumption is critical to extending battery life and usability.
 The ESP32 has a history of fairly dismal power consumption issues. This is further exposed with `furble` where we only use the Bluetooth Low Energy component, but wear the cost of a shared WiFi system.
 
-Previously, the Arduino framework was used to rapidly build a working system. However, improvements to the underlying ESP32 power management were unavailable due to a static Arduino configuration of the various ESP-IDF options. As of #148, we now have access to those power management options.
+Previously, the Arduino framework was used to rapidly build a working system. However, improvements to the underlying ESP32 power management were unavailable due to a static Arduino configuration of the various ESP-IDF options. As of [#148](https://github.com/gkoh/furble/pull/148), we now have access to those power management options.
 
 # Investigation
 
