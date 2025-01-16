@@ -5,7 +5,7 @@ This guide is for users that _just want to make it work_ and _does not require s
 
 # Guide
 The web installer is hosted here:
-- https://furble-web-installer.koh.wtf
+- https://web-installer.furble.net
 
 Steps:
 - Click on the above URL
