@@ -12,3 +12,4 @@ Welcome to the furble wiki!
 * [General Notes](General-Notes)
 * [Power Consumption](Power-Consumption)
 * [Reverse Engineering](Reverse-Engineering)
+* [Protocol Documentation](Protocol-Documentation)
