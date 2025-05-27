@@ -3,12 +3,9 @@
 Each camera manufacturer (and perhaps each camera) uses specific protocols to communicate with and control the camera over bluetooth.
 For `furble`, the primary interest is in the following functions:
 - initial scanning
-- initial pairing and connection
-- subsequent repeat connection
-- shutter press
-- shutter release
-- focus press
-- focus release
+- pairing, connection and re-connection
+- shutter press/release
+- focus press/release
 - location tagging
    - time and date
    - geographic positioning
