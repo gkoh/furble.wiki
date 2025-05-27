@@ -31,6 +31,8 @@ Fujifilm cameras act as a peripheral and send advertisements.
       - related to pairing/connection status
    - Notification 02 (`ad06c7b7-f41a-46f4-a29a712055319122`)
       - purpose unclear
+- Remote Control Service (`6514eb81-4e8f-458d-aa2ae691336cdfac`)
+   - Remote Control Characteristic (`7fcf49c6-4ff0-4777-a03d1a79166af7a8`)
 - Location Service (`3b46ec2b-48ba-41fd-b1b8ed860b60d22b`)
    - Location Characteristic (`0f36ec14-29e5-411a-a1b664ee8383f090`)
 
@@ -59,6 +61,21 @@ The manufacturer data in the advertisement is as follows:
 Repeat the *Initial Pairing* sequence, however, use the recorded *Pairing Token*, there is no requirement to scan for advertisements.
 
 ## Shutter/Focus Control
+Shutter and focus control operate via the *Remote Control Service* and *Remote Control Characteristic*.
+The following table summarises the control values written to the *Remote Control Characteristic*:
+| Function        | Value    |
+| :---:           | :---:    |
+| Command         | `0x0100` |
+| Shutter Press   | `0x0200` |
+| Shutter Release | `0x0000` |
+| Focus Press     | `0x3000` |
+
+Camera control sequence:
+- send *Command*
+- send one of:
+   - *Shutter Press*
+   - *Focus Press*
+- send *Shutter Release*
 
 # Canon
 
