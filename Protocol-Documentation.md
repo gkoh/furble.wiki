@@ -17,6 +17,10 @@ This page will aim to provide the current known methods for connecting and contr
 To date, all Fujifilm cameras appear to use a compatible bluetooth communication protocol.
 Fujifilm cameras act as a peripheral and send advertisements.
 
+## Connection
+Fujifilm uses unencrypted Bluetooth Low Energy connections.
+It does not use any native Bluetooth bonding to pair with the camera.
+
 ## UUIDs
 - Primary Service (`91f1de68-dff6-466e-8b65ff13b0f16fb8`)
    - Pairing Characteristic (`aba356eb-9633-4e60-b73ff52516dbd671`)
