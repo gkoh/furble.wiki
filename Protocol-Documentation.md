@@ -72,7 +72,7 @@ The following table summarises the control values written to the *Remote Control
 | Command         | `0x0100` |
 | Shutter Press   | `0x0200` |
 | Shutter Release | `0x0000` |
-| Focus Press     | `0x3000` |
+| Focus Press     | `0x0300` |
 
 Camera control sequence:
 - send *Command*
