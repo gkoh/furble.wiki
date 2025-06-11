@@ -96,7 +96,7 @@ packet-beta
   0-3: "Latitude"
   4-7: "Longitude"
   8-11: "Altitude"
-  12-15: "0x00"
+  12-15: "0x0000"
   16-17: "Year"
   18: "Day"
   19: "Month"
