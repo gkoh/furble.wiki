@@ -43,11 +43,15 @@ It does not use any native Bluetooth bonding to pair with the camera.
 ## Initial Scan
 
 The manufacturer data in the advertisement is as follows:
-| Index   | Length (bytes)| Function              |
-| :---:   | :---:         | ---                   |
-| `[0:1]` | 2             | Company ID (`0x04d8`) |
-| `[2]`   | 1             | `0x02` - guess this means 'type == camera' |
-| `[3:7]` | 4             | Pairing Token         |
+```mermaid
+packet-beta
+  0-1: "0x04d8"
+  2: "0x02"
+  3-7: "Pairing Token"
+```
+where:
+   - `0x04d8`: Company ID (Fujifilm)
+   - `0x02`: Guess this means 'type == camera'
 
 ## Initial Pairing
 - scan for advertisement with matching *Company ID* and *Type* == `0x02`
@@ -87,18 +91,23 @@ On some Fujifilm cameras, *Indication 02* is notified with the value `0x0100` wh
 However, it appears safe to write location data at any time.
 
 The location data is serialised according to the following format:
-| Index     | Type       | Size (bytes) | Description          |
-| :---:     | :---:      | :---:        | ---                  |
-| `[0:3]`   | `int32_t`  | 4            | Latitude * 10000000  |
-| `[4:7]`   | `int32_t`  | 4            | Longitude * 10000000 |
-| `[8:11]`  | `int32_t`  | 4            | Altitude (metres)    |
-| `[12:15]` |            | 4            | Always zero?         |
-| `[16:17]` | `uint16_t` | 2            | Year                 |
-| `[18]`    | `uint8_t`  | 1            | Day                  |
-| `[19]`    | `uint8_t`  | 1            | Month                |
-| `[20]`    | `uint8_t`  | 1            | Hour                 |
-| `[21]`    | `uint8_t`  | 1            | Minute               |
-| `[21]`    | `uint8_t`  | 1            | Second               |
+```mermaid
+packet-beta
+  0-3: "Latitude"
+  4-7: "Longitude"
+  8-11: "Altitude"
+  12-15: "0x00"
+  16-17: "Year"
+  18: "Day"
+  19: "Month"
+  20: "Hour"
+  21: "Minute"
+  22: "Second"
+```
+where:
+   - Latitude: Degrees latitude * 10000000
+   - Longitude: Degress longitdue * 10000000
+   - Altitude: altitude in metres
 
 Location and time data is sent in little endian order.
 
