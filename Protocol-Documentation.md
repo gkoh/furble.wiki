@@ -106,7 +106,7 @@ packet-beta
 ```
 where:
    - Latitude: Degrees latitude * 10000000
-   - Longitude: Degress longitdue * 10000000
+   - Longitude: Degrees longitude * 10000000
    - Altitude: altitude in metres
 
 Location and time data is sent in little endian order.
@@ -116,5 +116,28 @@ Location and time data is sent in little endian order.
 # Nikon
 
 # Sony
+
+## Location Tagging
+```mermaid
+packet-beta
+  0-10: "Prefix"
+  11-14: "Latitude"
+  15-18: "Longitude"
+  19-20: "Year"
+  21: "Month"
+  22: "Day"
+  23: "Hour"
+  24: "Minute"
+  25: "Second"
+  26-91: "0x00"
+  92-93: "UTC offset"
+  94-95: "0x00"
+```
+where:
+   - Prefix: is fixed `005d0802fc030000101010`
+   - Latitude: Degrees latitude * 10000000
+   - Longitude: Degrees longitude * 10000000
+
+Location and time data is sent in big endian order.
 
 # Mobile Device (iOS & Android)
