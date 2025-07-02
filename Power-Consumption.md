@@ -22,6 +22,9 @@ The following scenarios will be tested:
 * using a different framework
    * with Arduino
    * with ESP-IDF and power management enabled
+      * dynamic frequency scaling (DFS)
+      * FreeRTOS tickless idle
+      * light sleep with 10MHz minimum clock
 * with different backlight levels
    * minimum
    * 50%
