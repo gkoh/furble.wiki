@@ -22,23 +22,21 @@ Fujifilm uses unencrypted Bluetooth Low Energy connections.
 It does not use any native Bluetooth bonding to pair with the camera.
 
 ## UUIDs
-- Primary Service (`91f1de68-dff6-466e-8b65ff13b0f16fb8`)
-   - Pairing Characteristic (`aba356eb-9633-4e60-b73ff52516dbd671`)
-   - Identifier Characteristic (`85b9163e-62d1-49ff-a6f5054b4630d4a1`)
-- Notification Service (`4c0020fe-f3b6-40de-acc977d129067b14`)
-   - Indication 01 (`a68e3f66-0fcc-4395-8d4caa980b5877fa`)
-      - purpose unclear
-   - Indication 02 (`bd17ba04-b76b-4892-a545b73ba1f74dae`)
-      - location update request    
-   - Indication 03 (`049ec406-ef75-4205-a39008fe209c51f0`)
-   - Notification 01 (`f9150137-5d40-4801-a8dcf7fc5b01da50`)
-      - related to pairing/connection status
-   - Notification 02 (`ad06c7b7-f41a-46f4-a29a712055319122`)
-      - purpose unclear
-- Remote Control Service (`6514eb81-4e8f-458d-aa2ae691336cdfac`)
-   - Remote Control Characteristic (`7fcf49c6-4ff0-4777-a03d1a79166af7a8`)
-- Location Service (`3b46ec2b-48ba-41fd-b1b8ed860b60d22b`)
-   - Location Characteristic (`0f36ec14-29e5-411a-a1b664ee8383f090`)
+| Service                               | Characteristic                        | Description     |
+| :-----------------------------------  | :------------------------------------ | --------------- |
+| `91f1de68-dff6-466e-8b65ff13b0f16fb8` |                                       | Primary Service |
+|                                       | `aba356eb-9633-4e60-b73ff52516dbd671` | Pairing         | 
+|                                       | `85b9163e-62d1-49ff-a6f5054b4630d4a1` | Identifier      |
+| `4c0020fe-f3b6-40de-acc977d129067b14` |                                       | Notification    |
+|                                       | `a68e3f66-0fcc-4395-8d4caa980b5877fa` | Indication 01 - purpose unclear |
+|                                       | `bd17ba04-b76b-4892-a545b73ba1f74dae` | Indication 02 - location update request |
+|                                       | `049ec406-ef75-4205-a39008fe209c51f0` | Indication 03 |
+|                                       | `f9150137-5d40-4801-a8dcf7fc5b01da50` | Notification 01 - related to pairing/connection status |
+|                                       | `ad06c7b7-f41a-46f4-a29a712055319122` | purpose unclear |
+| `6514eb81-4e8f-458d-aa2ae691336cdfac` |                                       | Remote Control Service |
+|                                       | `7fcf49c6-4ff0-4777-a03d1a79166af7a8` | Remote Control |
+| `3b46ec2b-48ba-41fd-b1b8ed860b60d22b` |                                       | Location Service |
+|                                       | `0f36ec14-29e5-411a-a1b664ee8383f090` | Location/Time updates |
 
 ## Initial Scan
 
