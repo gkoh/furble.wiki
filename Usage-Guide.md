@@ -1,10 +1,6 @@
-# Overview
+# Menu System
 
-## Menu System
-
-### Menu Map
-
-#### Main Screen
+## Main Screen
 
 * [Connect](#Connect) (disabled if no saved connections)
 * [Scan](#Scan)
@@ -12,32 +8,32 @@
 * [Settings](#Settings)
 * [Off](#Off)
 
-#### Connect
+### Connect
 
 Displays a list of connectable targets. Once a target is connected, the following menu system is accessible:
 
 * Remote
-    * Shutter
-    * Focus
-    * Shutter Lock
+ * Shutter
+ * Focus
+ * Shutter Lock
 * Interval
-    * Start
-    * Stop
-      * Count
-      * Delay
-      * Shutter
+ * Start
+ * Stop
+   * Count
+   * Delay
+   * Shutter
 * Disconnect
 
-#### Scan
+### Scan
 
 Requests a scan for target devices. Connectable targets will appear as a list.
 If target successfully connects, the entry is saved and the 'Connected' menu system is displayed.
 
-#### Delete
+### Delete
 
 Saved entries are displayed for deletion.
 
-#### Settings
+### Settings
 
 A variety of options for customising `furble`.
 The settings menu contains the following menu system:
@@ -61,7 +57,7 @@ The settings menu contains the following menu system:
 * TX Power
 * About
 
-#### Off
+### Off
 
 Power off the device.
 
@@ -69,11 +65,54 @@ Power off the device.
 
 ## Touch Screen
 
-## Physical Buttons
+At time of writing, only the M5Core2 has been tested. All user interface widgets are touch responsive:
+* in menus
+   * touch the desired entry
+   * drag up/down to scroll entries
+* in rollers (ie intervalometer configuration)
+   * drag up/down to adjust entry
 
-### M5StickC Devices
+For M5Core2, the 'hardware' touch buttons are active and operate identically to the M5 Core.
 
-### M5Stack Devices
+During shutter control:
+* press 'Shutter' button to release shutter
+* press and hold 'Shutter' button for continuous shooting
+* press and/or hold 'Focus' button to auto-focus
+* press and hold 'Shutter Lock' to lock shutter open
+   * press and hold 'Shutter Lock' again to release
+
+To activate screen lock:
+* double click the PWR button
+   * a message box will open
+* double click the PWR button to unlock
+
+## Hardware Buttons
+
+All supported controllers have three buttons designated:
+- previous
+- select
+- next
+
+For M5StickC format controllers:
+- previous == power button
+- select == big M5 button below screen
+- next == right side button
+
+For M5 Core controllers:
+- previous == left button
+- select == middle button
+- next == right button
+
+Basic navigation:
+* previous == highlight up/previous/right entry
+* next == highlight down/next/left entry
+* select == action
+
+For slider and roller elements (eg. brightness control, intervalometer numbers):
+* highlight the desired element with previous/next
+* press select to 'edit' the element
+* press next/previous to up/down increase/decrease
+* press select to 'confirm' the change
 
 ## Features
 
