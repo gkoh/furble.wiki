@@ -13,15 +13,15 @@
 Displays a list of connectable targets. Once a target is connected, the following menu system is accessible:
 
 * Remote
- * Shutter
- * Focus
- * Shutter Lock
-* Interval
- * Start
- * Stop
-   * Count
-   * Delay
    * Shutter
+   * Focus
+   * Shutter Lock
+* Interval
+   * Start
+   * Stop
+      * Count
+      * Delay
+      * Shutter
 * Disconnect
 
 ### Scan
