@@ -42,7 +42,7 @@ The settings menu contains the following menu system:
    * Backlight brightness
    * Inactivity timeout
 * [Features](#Features)
-   * Faux-NY
+   * FauxNY
    * Infinite-Reconnect
    * Multi-Connect
 * GPS
@@ -94,16 +94,17 @@ All supported controllers have three buttons designated:
 - next
 
 For M5StickC format controllers:
-- previous == power button
-- select == big M5 button below screen
-- next == right side button
+- previous == power button (Button C)
+- select == big M5 button below screen (Button A)
+- next == right side button (Button B)
 
 For M5 Core controllers:
 - previous == left button
 - select == middle button
 - next == right button
 
-Basic navigation:
+## Basic Navigation
+
 * previous == highlight up/previous/right entry
 * next == highlight down/next/left entry
 * select == action
@@ -120,11 +121,12 @@ Individual features are enabled under `Settings->Features`. Features modify the 
 
 ## Descriptions
 
-### Faux-NY
+### FauxNY
 
 A pun on 'Sony' and 'phony', this is primarily a debug tool for testing.
-`Faux-NY` is a fully virtual target camera that will:
+`FauxNY` is a fully virtual target camera that will:
 * always appear when scanning
+   * targets appear as `FauxNY-n`
 * always connect
 
 It has proven incredibly useful for testing changes to the user interface without requiring an actual camera.
