@@ -27,7 +27,7 @@ Display a list of saved targets. Once a target is connected, the following menu 
 ### Scan
 
 Requests a scan for target devices. Connectable targets will appear as a list.
-If target successfully connects, the entry is saved and the 'Connected' menu system is displayed.
+If the target successfully connects, the entry is saved and the 'Connected' menu system is displayed.
 
 ### Delete
 
