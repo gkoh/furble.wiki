@@ -10,7 +10,7 @@
 
 ### Connect
 
-Displays a list of connectable targets. Once a target is connected, the following menu system is accessible:
+Display a list of saved targets. Once a target is connected, the following menu system is accessible:
 
 * Remote
    * Shutter
