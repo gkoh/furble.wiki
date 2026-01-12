@@ -18,8 +18,11 @@ To date, all Fujifilm cameras appear to use a compatible bluetooth communication
 Fujifilm cameras act as a peripheral and send advertisements.
 
 ## Connection
-Fujifilm uses unencrypted Bluetooth Low Energy connections.
+Older Fujifilm firmware uses unencrypted Bluetooth Low Energy connections.
 It does not use any native Bluetooth bonding to pair with the camera.
+
+Newer Fujifilm firmware (circa mid 2025) requires encrypted Bluetooth Low Energy connections.
+This requires secure bonding with the camera.
 
 ## UUIDs
 | Service                               | Characteristic                        | Description     |
