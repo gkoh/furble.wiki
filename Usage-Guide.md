@@ -119,6 +119,11 @@ For slider and roller elements (eg. brightness control, intervalometer numbers):
 
 Individual features are enabled under `Settings->Features`. Features modify the system behaviour in subtle ways with specific purpose.
 
+### Auto-Connect
+
+When enabled, the first saved camera connection is automatically connected when `furble` powers on.
+This is useful for rapid use with a favourite camera by avoiding initial menu navigation.
+
 ### FauxNY
 
 A pun on 'Sony' and 'phony', this is primarily a debug tool for testing.
