@@ -38,7 +38,7 @@ Saved entries are displayed for deletion.
 A variety of options for customising `furble`.
 The settings menu contains the following menu system:
 
-* Backlight
+* Display
    * Backlight brightness
    * Inactivity timeout
 * [Features](#Features)
